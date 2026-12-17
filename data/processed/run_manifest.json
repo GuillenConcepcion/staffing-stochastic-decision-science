@@ -1,0 +1,54 @@
+{
+  "service": "staffing-stochastic-decision-science",
+  "version": "0.1.0",
+  "generated_at_utc": "2026-12-17T11:08:33.184323+00:00",
+  "parameters": {
+    "n_draws": 600,
+    "n_hours_per_store": 120
+  },
+  "economics": {
+    "hourly_wage_usd": 22.0,
+    "service_rate_per_cashier_hr": 14.0,
+    "avg_basket_gross_margin_usd": 16.5,
+    "future_clv_at_risk_usd": 140.0,
+    "wait_abandonment_half_life_min": 8.0,
+    "churn_sensitivity_per_min": 0.012,
+    "max_churn_penalty_prob": 0.25,
+    "sla_target_wait_min": 4.0,
+    "risk_aversion_gamma": 0.0025
+  },
+  "artifacts": {
+    "alloc_milp_fixed.csv": {
+      "bytes": 2175,
+      "sha256": "0552efef072a5c981a5453543159aee41b9ac6501aa41946a2b879c2322bcd0c"
+    },
+    "alloc_milp_optimal.csv": {
+      "bytes": 2213,
+      "sha256": "ae658d6e0b0a6e1288be7614a228ec027676f48314afbf6d893c1eebf25db04d"
+    },
+    "fermi_business_case.csv": {
+      "bytes": 938,
+      "sha256": "7d52798f35467af0a89897fc766d038b7fd522bfb517507a6ffa55eda204afea"
+    },
+    "historical_traffic.csv": {
+      "bytes": 46877,
+      "sha256": "40dbf1623f0aa42164fd62bd4c1a9d7dbc0384c9c1e2519976f027789864fc4f"
+    },
+    "hypothesis_tests.json": {
+      "bytes": 1240,
+      "sha256": "e8248fe675dcc5d6a30ec54cdee0fbefe83b768984817408bc383c6186d2aba2"
+    },
+    "monthly_simulation.csv": {
+      "bytes": 510,
+      "sha256": "b38b2f33cd038fa2f2a15badf9abdc60e5bb7c117a9d0aa2e243887b0de45189"
+    },
+    "network_saa_grid.csv": {
+      "bytes": 21463,
+      "sha256": "a2b516dff8c4ba63c06c45ec9833f2fffa734746b62e3d68c50ce870770c9988"
+    },
+    "policy_comparison.csv": {
+      "bytes": 676,
+      "sha256": "a24ce41c67d9b531b1385909592512006102a03a2ee893154296d3a4fbbe2a63"
+    }
+  }
+}

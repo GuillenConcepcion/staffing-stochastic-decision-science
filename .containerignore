@@ -1,0 +1,17 @@
+# Exclude development, cache, notebook, and heavy media artifacts from container build context
+.git/
+.github/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+notebooks/
+docs/
+images/
+tests/
+reports/figures/
+reports/media/
+data/
+.env
+.env.*

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "H1",
+    "title": "Sobredispersión vs. Poisson Puro (Test χ²)",
+    "result": "Rechaza H0 en 8/8 tiendas",
+    "pvalue": "max p=4.20e-05 (min 1.49e-131)",
+    "takeaway": "Ratio Var/Media entre 1.59x y 8.07x; obliga a modelar con Gamma-Poisson.",
+    "rejected_h0": true
+  },
+  {
+    "id": "H2",
+    "title": "Heterogeneidad de Tráfico y Varianza entre Tiendas",
+    "result": "Rechaza H0 (ANOVA, Kruskal, Levene)",
+    "pvalue": "ANOVA 2.14e-119 / Levene 4.19e-34",
+    "takeaway": "Kruskal p=2.35e-101; asignaciones planas (4-5 cajeros) destruyen eficiencia.",
+    "rejected_h0": true
+  },
+  {
+    "id": "H3",
+    "title": "Trampa de Jensen en Colas Erlang-C (ST-01, c=6)",
+    "result": "Confirmada (E[Wq] > Wq(E[λ]))",
+    "pvalue": "espera 4.75e-49 / Π 2.37e-82",
+    "takeaway": "Espera real 7.37 min vs 2.01 min plug-in; sesgo optimista +$273/h.",
+    "rejected_h0": true
+  },
+  {
+    "id": "H4",
+    "title": "Superioridad MILP en Simulación Mensual (300h acopladas)",
+    "result": "Confirmada (Test t pareado)",
+    "pvalue": "Fijo 1.73e-39 / Óptimo 2.08e-121",
+    "takeaway": "+$209,016/mes a costo $0 y +$731,852/mes en óptimo regional.",
+    "rejected_h0": true
+  }
+]

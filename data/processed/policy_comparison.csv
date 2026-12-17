@@ -1,0 +1,6 @@
+policy,total_cashiers,hourly_wage_usd,expected_profit_hr_usd,incremental_profit_hr_usd,certainty_equivalent_hr_usd,cvar_95_hr_usd,avg_wait_min,max_store_wait_min,avg_sla_breach_pct
+1. Status Quo (Actual),36,792.0,2092.11,0.0,1552.3,-745.1,5.88,14.86,25.0
+2. Determinista Ingenuo (Sin Colas),28,616.0,364.33,-1727.78,-84.05,-1805.25,13.51,18.39,62.7
+3. Heurística Vaughan (Reasignación = Plantilla),36,792.0,2358.13,266.02,1589.94,-1884.47,4.24,7.9,21.2
+"4. MILP Exacto (Misma Plantilla, Averso al Riesgo)",36,792.0,2730.77,638.66,2555.98,871.98,10.18,43.89,25.7
+5. MILP Óptimo Regional (Averso al Riesgo + SLA),58,1276.0,4449.18,2357.07,4123.76,1957.57,0.13,0.25,0.1

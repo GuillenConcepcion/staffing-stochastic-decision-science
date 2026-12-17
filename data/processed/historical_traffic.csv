@@ -1,0 +1,961 @@
+store_id,store_name,segment,hour_idx,latent_rate_hr,observed_arrivals
+ST-01,Downtown Flagship,Urban Peak,0,72.115,65
+ST-01,Downtown Flagship,Urban Peak,1,81.348,84
+ST-01,Downtown Flagship,Urban Peak,2,35.912,38
+ST-01,Downtown Flagship,Urban Peak,3,68.654,66
+ST-01,Downtown Flagship,Urban Peak,4,65.908,70
+ST-01,Downtown Flagship,Urban Peak,5,84.159,83
+ST-01,Downtown Flagship,Urban Peak,6,67.471,61
+ST-01,Downtown Flagship,Urban Peak,7,75.401,84
+ST-01,Downtown Flagship,Urban Peak,8,73.396,57
+ST-01,Downtown Flagship,Urban Peak,9,84.138,73
+ST-01,Downtown Flagship,Urban Peak,10,62.81,58
+ST-01,Downtown Flagship,Urban Peak,11,91.952,109
+ST-01,Downtown Flagship,Urban Peak,12,58.496,53
+ST-01,Downtown Flagship,Urban Peak,13,76.737,64
+ST-01,Downtown Flagship,Urban Peak,14,74.285,56
+ST-01,Downtown Flagship,Urban Peak,15,115.165,92
+ST-01,Downtown Flagship,Urban Peak,16,57.057,61
+ST-01,Downtown Flagship,Urban Peak,17,78.484,74
+ST-01,Downtown Flagship,Urban Peak,18,64.105,45
+ST-01,Downtown Flagship,Urban Peak,19,51.908,46
+ST-01,Downtown Flagship,Urban Peak,20,81.193,83
+ST-01,Downtown Flagship,Urban Peak,21,46.564,31
+ST-01,Downtown Flagship,Urban Peak,22,54.489,55
+ST-01,Downtown Flagship,Urban Peak,23,68.44,78
+ST-01,Downtown Flagship,Urban Peak,24,83.983,100
+ST-01,Downtown Flagship,Urban Peak,25,79.816,88
+ST-01,Downtown Flagship,Urban Peak,26,71.805,79
+ST-01,Downtown Flagship,Urban Peak,27,42.444,43
+ST-01,Downtown Flagship,Urban Peak,28,57.772,67
+ST-01,Downtown Flagship,Urban Peak,29,61.186,58
+ST-01,Downtown Flagship,Urban Peak,30,51.25,46
+ST-01,Downtown Flagship,Urban Peak,31,39.368,39
+ST-01,Downtown Flagship,Urban Peak,32,69.328,62
+ST-01,Downtown Flagship,Urban Peak,33,80.506,77
+ST-01,Downtown Flagship,Urban Peak,34,59.884,57
+ST-01,Downtown Flagship,Urban Peak,35,83.687,99
+ST-01,Downtown Flagship,Urban Peak,36,45.029,41
+ST-01,Downtown Flagship,Urban Peak,37,50.406,59
+ST-01,Downtown Flagship,Urban Peak,38,68.935,77
+ST-01,Downtown Flagship,Urban Peak,39,58.515,61
+ST-01,Downtown Flagship,Urban Peak,40,78.687,85
+ST-01,Downtown Flagship,Urban Peak,41,75.182,80
+ST-01,Downtown Flagship,Urban Peak,42,59.633,50
+ST-01,Downtown Flagship,Urban Peak,43,46.199,35
+ST-01,Downtown Flagship,Urban Peak,44,57.789,65
+ST-01,Downtown Flagship,Urban Peak,45,75.673,83
+ST-01,Downtown Flagship,Urban Peak,46,79.529,99
+ST-01,Downtown Flagship,Urban Peak,47,58.584,61
+ST-01,Downtown Flagship,Urban Peak,48,39.309,41
+ST-01,Downtown Flagship,Urban Peak,49,44.349,46
+ST-01,Downtown Flagship,Urban Peak,50,74.022,73
+ST-01,Downtown Flagship,Urban Peak,51,59.369,66
+ST-01,Downtown Flagship,Urban Peak,52,59.752,60
+ST-01,Downtown Flagship,Urban Peak,53,50.184,63
+ST-01,Downtown Flagship,Urban Peak,54,49.928,40
+ST-01,Downtown Flagship,Urban Peak,55,83.3,88
+ST-01,Downtown Flagship,Urban Peak,56,74.726,82
+ST-01,Downtown Flagship,Urban Peak,57,55.675,52
+ST-01,Downtown Flagship,Urban Peak,58,67.587,74
+ST-01,Downtown Flagship,Urban Peak,59,70.692,67
+ST-01,Downtown Flagship,Urban Peak,60,101.109,89
+ST-01,Downtown Flagship,Urban Peak,61,48.793,62
+ST-01,Downtown Flagship,Urban Peak,62,70.443,67
+ST-01,Downtown Flagship,Urban Peak,63,83.186,85
+ST-01,Downtown Flagship,Urban Peak,64,97.698,106
+ST-01,Downtown Flagship,Urban Peak,65,54.915,45
+ST-01,Downtown Flagship,Urban Peak,66,59.165,62
+ST-01,Downtown Flagship,Urban Peak,67,78.888,81
+ST-01,Downtown Flagship,Urban Peak,68,42.253,49
+ST-01,Downtown Flagship,Urban Peak,69,72.29,71
+ST-01,Downtown Flagship,Urban Peak,70,111.272,105
+ST-01,Downtown Flagship,Urban Peak,71,74.319,82
+ST-01,Downtown Flagship,Urban Peak,72,33.698,30
+ST-01,Downtown Flagship,Urban Peak,73,52.092,56
+ST-01,Downtown Flagship,Urban Peak,74,55.375,46
+ST-01,Downtown Flagship,Urban Peak,75,88.339,93
+ST-01,Downtown Flagship,Urban Peak,76,63.287,66
+ST-01,Downtown Flagship,Urban Peak,77,39.477,34
+ST-01,Downtown Flagship,Urban Peak,78,65.218,80
+ST-01,Downtown Flagship,Urban Peak,79,68.701,74
+ST-01,Downtown Flagship,Urban Peak,80,57.277,38
+ST-01,Downtown Flagship,Urban Peak,81,49.694,40
+ST-01,Downtown Flagship,Urban Peak,82,114.807,123
+ST-01,Downtown Flagship,Urban Peak,83,83.26,94
+ST-01,Downtown Flagship,Urban Peak,84,85.314,92
+ST-01,Downtown Flagship,Urban Peak,85,63.323,58
+ST-01,Downtown Flagship,Urban Peak,86,54.666,39
+ST-01,Downtown Flagship,Urban Peak,87,58.037,63
+ST-01,Downtown Flagship,Urban Peak,88,44.996,34
+ST-01,Downtown Flagship,Urban Peak,89,100.545,110
+ST-01,Downtown Flagship,Urban Peak,90,64.019,66
+ST-01,Downtown Flagship,Urban Peak,91,93.918,115
+ST-01,Downtown Flagship,Urban Peak,92,58.798,60
+ST-01,Downtown Flagship,Urban Peak,93,74.61,78
+ST-01,Downtown Flagship,Urban Peak,94,69.726,60
+ST-01,Downtown Flagship,Urban Peak,95,43.699,42
+ST-01,Downtown Flagship,Urban Peak,96,104.176,90
+ST-01,Downtown Flagship,Urban Peak,97,59.281,54
+ST-01,Downtown Flagship,Urban Peak,98,47.524,46
+ST-01,Downtown Flagship,Urban Peak,99,79.061,83
+ST-01,Downtown Flagship,Urban Peak,100,66.127,64
+ST-01,Downtown Flagship,Urban Peak,101,72.77,75
+ST-01,Downtown Flagship,Urban Peak,102,67.94,67
+ST-01,Downtown Flagship,Urban Peak,103,34.688,36
+ST-01,Downtown Flagship,Urban Peak,104,51.609,56
+ST-01,Downtown Flagship,Urban Peak,105,51.055,54
+ST-01,Downtown Flagship,Urban Peak,106,84.966,93
+ST-01,Downtown Flagship,Urban Peak,107,66.8,65
+ST-01,Downtown Flagship,Urban Peak,108,75.833,72
+ST-01,Downtown Flagship,Urban Peak,109,60.255,74
+ST-01,Downtown Flagship,Urban Peak,110,76.857,77
+ST-01,Downtown Flagship,Urban Peak,111,63.362,59
+ST-01,Downtown Flagship,Urban Peak,112,62.105,62
+ST-01,Downtown Flagship,Urban Peak,113,69.596,52
+ST-01,Downtown Flagship,Urban Peak,114,67.938,64
+ST-01,Downtown Flagship,Urban Peak,115,125.681,119
+ST-01,Downtown Flagship,Urban Peak,116,51.45,60
+ST-01,Downtown Flagship,Urban Peak,117,42.356,35
+ST-01,Downtown Flagship,Urban Peak,118,72.332,61
+ST-01,Downtown Flagship,Urban Peak,119,53.447,60
+ST-02,Tech District Hub,Urban Peak,0,63.542,70
+ST-02,Tech District Hub,Urban Peak,1,52.885,52
+ST-02,Tech District Hub,Urban Peak,2,55.708,63
+ST-02,Tech District Hub,Urban Peak,3,61.771,69
+ST-02,Tech District Hub,Urban Peak,4,47.915,42
+ST-02,Tech District Hub,Urban Peak,5,82.427,77
+ST-02,Tech District Hub,Urban Peak,6,45.505,50
+ST-02,Tech District Hub,Urban Peak,7,54.289,60
+ST-02,Tech District Hub,Urban Peak,8,51.001,61
+ST-02,Tech District Hub,Urban Peak,9,58.718,48
+ST-02,Tech District Hub,Urban Peak,10,81.299,86
+ST-02,Tech District Hub,Urban Peak,11,44.874,36
+ST-02,Tech District Hub,Urban Peak,12,63.353,74
+ST-02,Tech District Hub,Urban Peak,13,66.135,69
+ST-02,Tech District Hub,Urban Peak,14,74.222,55
+ST-02,Tech District Hub,Urban Peak,15,46.717,42
+ST-02,Tech District Hub,Urban Peak,16,46.24,54
+ST-02,Tech District Hub,Urban Peak,17,54.451,56
+ST-02,Tech District Hub,Urban Peak,18,54.72,65
+ST-02,Tech District Hub,Urban Peak,19,44.085,46
+ST-02,Tech District Hub,Urban Peak,20,66.519,64
+ST-02,Tech District Hub,Urban Peak,21,64.909,70
+ST-02,Tech District Hub,Urban Peak,22,89.806,88
+ST-02,Tech District Hub,Urban Peak,23,52.757,53
+ST-02,Tech District Hub,Urban Peak,24,43.81,42
+ST-02,Tech District Hub,Urban Peak,25,45.492,38
+ST-02,Tech District Hub,Urban Peak,26,61.62,54
+ST-02,Tech District Hub,Urban Peak,27,46.972,44
+ST-02,Tech District Hub,Urban Peak,28,67.701,74
+ST-02,Tech District Hub,Urban Peak,29,48.352,55
+ST-02,Tech District Hub,Urban Peak,30,59.517,69
+ST-02,Tech District Hub,Urban Peak,31,55.954,44
+ST-02,Tech District Hub,Urban Peak,32,45.363,50
+ST-02,Tech District Hub,Urban Peak,33,39.095,37
+ST-02,Tech District Hub,Urban Peak,34,75.883,79
+ST-02,Tech District Hub,Urban Peak,35,62.045,60
+ST-02,Tech District Hub,Urban Peak,36,42.388,55
+ST-02,Tech District Hub,Urban Peak,37,43.349,37
+ST-02,Tech District Hub,Urban Peak,38,89.102,86
+ST-02,Tech District Hub,Urban Peak,39,46.105,38
+ST-02,Tech District Hub,Urban Peak,40,82.113,78
+ST-02,Tech District Hub,Urban Peak,41,60.389,54
+ST-02,Tech District Hub,Urban Peak,42,37.019,33
+ST-02,Tech District Hub,Urban Peak,43,51.244,44
+ST-02,Tech District Hub,Urban Peak,44,68.84,68
+ST-02,Tech District Hub,Urban Peak,45,35.758,22
+ST-02,Tech District Hub,Urban Peak,46,49.29,49
+ST-02,Tech District Hub,Urban Peak,47,48.666,43
+ST-02,Tech District Hub,Urban Peak,48,64.677,71
+ST-02,Tech District Hub,Urban Peak,49,63.29,49
+ST-02,Tech District Hub,Urban Peak,50,64.631,60
+ST-02,Tech District Hub,Urban Peak,51,60.192,48
+ST-02,Tech District Hub,Urban Peak,52,63.264,66
+ST-02,Tech District Hub,Urban Peak,53,40.973,34
+ST-02,Tech District Hub,Urban Peak,54,60.283,62
+ST-02,Tech District Hub,Urban Peak,55,79.329,74
+ST-02,Tech District Hub,Urban Peak,56,57.33,55
+ST-02,Tech District Hub,Urban Peak,57,48.764,55
+ST-02,Tech District Hub,Urban Peak,58,49.845,64
+ST-02,Tech District Hub,Urban Peak,59,77.815,91
+ST-02,Tech District Hub,Urban Peak,60,29.686,26
+ST-02,Tech District Hub,Urban Peak,61,99.765,89
+ST-02,Tech District Hub,Urban Peak,62,34.145,33
+ST-02,Tech District Hub,Urban Peak,63,53.031,58
+ST-02,Tech District Hub,Urban Peak,64,42.877,52
+ST-02,Tech District Hub,Urban Peak,65,64.428,65
+ST-02,Tech District Hub,Urban Peak,66,67.08,60
+ST-02,Tech District Hub,Urban Peak,67,59.29,66
+ST-02,Tech District Hub,Urban Peak,68,54.951,55
+ST-02,Tech District Hub,Urban Peak,69,36.208,37
+ST-02,Tech District Hub,Urban Peak,70,51.672,42
+ST-02,Tech District Hub,Urban Peak,71,54.519,71
+ST-02,Tech District Hub,Urban Peak,72,42.987,58
+ST-02,Tech District Hub,Urban Peak,73,61.404,63
+ST-02,Tech District Hub,Urban Peak,74,59.367,53
+ST-02,Tech District Hub,Urban Peak,75,52.538,49
+ST-02,Tech District Hub,Urban Peak,76,56.645,56
+ST-02,Tech District Hub,Urban Peak,77,52.296,53
+ST-02,Tech District Hub,Urban Peak,78,36.464,41
+ST-02,Tech District Hub,Urban Peak,79,63.794,60
+ST-02,Tech District Hub,Urban Peak,80,28.349,26
+ST-02,Tech District Hub,Urban Peak,81,60.724,63
+ST-02,Tech District Hub,Urban Peak,82,40.596,47
+ST-02,Tech District Hub,Urban Peak,83,61.84,76
+ST-02,Tech District Hub,Urban Peak,84,62.362,66
+ST-02,Tech District Hub,Urban Peak,85,62.4,47
+ST-02,Tech District Hub,Urban Peak,86,68.905,58
+ST-02,Tech District Hub,Urban Peak,87,75.946,79
+ST-02,Tech District Hub,Urban Peak,88,51.093,64
+ST-02,Tech District Hub,Urban Peak,89,68.499,74
+ST-02,Tech District Hub,Urban Peak,90,50.793,54
+ST-02,Tech District Hub,Urban Peak,91,61.327,61
+ST-02,Tech District Hub,Urban Peak,92,71.046,67
+ST-02,Tech District Hub,Urban Peak,93,46.234,50
+ST-02,Tech District Hub,Urban Peak,94,30.52,33
+ST-02,Tech District Hub,Urban Peak,95,45.18,60
+ST-02,Tech District Hub,Urban Peak,96,73.65,80
+ST-02,Tech District Hub,Urban Peak,97,43.826,45
+ST-02,Tech District Hub,Urban Peak,98,72.61,73
+ST-02,Tech District Hub,Urban Peak,99,45.234,44
+ST-02,Tech District Hub,Urban Peak,100,53.887,50
+ST-02,Tech District Hub,Urban Peak,101,56.698,55
+ST-02,Tech District Hub,Urban Peak,102,43.777,33
+ST-02,Tech District Hub,Urban Peak,103,54.031,57
+ST-02,Tech District Hub,Urban Peak,104,37.94,32
+ST-02,Tech District Hub,Urban Peak,105,52.184,61
+ST-02,Tech District Hub,Urban Peak,106,55.571,59
+ST-02,Tech District Hub,Urban Peak,107,30.882,27
+ST-02,Tech District Hub,Urban Peak,108,45.089,41
+ST-02,Tech District Hub,Urban Peak,109,60.872,73
+ST-02,Tech District Hub,Urban Peak,110,42.572,43
+ST-02,Tech District Hub,Urban Peak,111,63.286,82
+ST-02,Tech District Hub,Urban Peak,112,64.791,59
+ST-02,Tech District Hub,Urban Peak,113,60.808,57
+ST-02,Tech District Hub,Urban Peak,114,68.296,66
+ST-02,Tech District Hub,Urban Peak,115,37.35,46
+ST-02,Tech District Hub,Urban Peak,116,71.844,70
+ST-02,Tech District Hub,Urban Peak,117,43.945,52
+ST-02,Tech District Hub,Urban Peak,118,58.263,59
+ST-02,Tech District Hub,Urban Peak,119,85.44,89
+ST-03,Airport Express,High Volatility,0,35.621,41
+ST-03,Airport Express,High Volatility,1,60.365,71
+ST-03,Airport Express,High Volatility,2,58.203,60
+ST-03,Airport Express,High Volatility,3,46.11,38
+ST-03,Airport Express,High Volatility,4,109.3,109
+ST-03,Airport Express,High Volatility,5,81.868,93
+ST-03,Airport Express,High Volatility,6,57.669,60
+ST-03,Airport Express,High Volatility,7,58.349,55
+ST-03,Airport Express,High Volatility,8,81.411,90
+ST-03,Airport Express,High Volatility,9,73.499,76
+ST-03,Airport Express,High Volatility,10,48.658,46
+ST-03,Airport Express,High Volatility,11,58.559,48
+ST-03,Airport Express,High Volatility,12,48.351,56
+ST-03,Airport Express,High Volatility,13,32.007,29
+ST-03,Airport Express,High Volatility,14,25.916,25
+ST-03,Airport Express,High Volatility,15,54.023,46
+ST-03,Airport Express,High Volatility,16,120.958,117
+ST-03,Airport Express,High Volatility,17,80.935,81
+ST-03,Airport Express,High Volatility,18,47.035,38
+ST-03,Airport Express,High Volatility,19,50.896,47
+ST-03,Airport Express,High Volatility,20,42.645,57
+ST-03,Airport Express,High Volatility,21,26.503,18
+ST-03,Airport Express,High Volatility,22,44.857,54
+ST-03,Airport Express,High Volatility,23,49.91,48
+ST-03,Airport Express,High Volatility,24,53.13,49
+ST-03,Airport Express,High Volatility,25,75.756,86
+ST-03,Airport Express,High Volatility,26,59.37,50
+ST-03,Airport Express,High Volatility,27,76.136,91
+ST-03,Airport Express,High Volatility,28,61.867,59
+ST-03,Airport Express,High Volatility,29,59.889,55
+ST-03,Airport Express,High Volatility,30,63.719,51
+ST-03,Airport Express,High Volatility,31,36.576,40
+ST-03,Airport Express,High Volatility,32,66.779,84
+ST-03,Airport Express,High Volatility,33,44.943,51
+ST-03,Airport Express,High Volatility,34,45.479,46
+ST-03,Airport Express,High Volatility,35,51.214,51
+ST-03,Airport Express,High Volatility,36,43.427,41
+ST-03,Airport Express,High Volatility,37,33.757,32
+ST-03,Airport Express,High Volatility,38,49.811,49
+ST-03,Airport Express,High Volatility,39,45.559,48
+ST-03,Airport Express,High Volatility,40,44.969,37
+ST-03,Airport Express,High Volatility,41,47.973,48
+ST-03,Airport Express,High Volatility,42,20.382,10
+ST-03,Airport Express,High Volatility,43,45.09,32
+ST-03,Airport Express,High Volatility,44,79.585,81
+ST-03,Airport Express,High Volatility,45,77.272,78
+ST-03,Airport Express,High Volatility,46,50.438,44
+ST-03,Airport Express,High Volatility,47,49.823,52
+ST-03,Airport Express,High Volatility,48,18.219,27
+ST-03,Airport Express,High Volatility,49,40.456,30
+ST-03,Airport Express,High Volatility,50,63.49,62
+ST-03,Airport Express,High Volatility,51,43.044,41
+ST-03,Airport Express,High Volatility,52,71.102,72
+ST-03,Airport Express,High Volatility,53,69.545,65
+ST-03,Airport Express,High Volatility,54,40.164,43
+ST-03,Airport Express,High Volatility,55,51.807,46
+ST-03,Airport Express,High Volatility,56,81.892,73
+ST-03,Airport Express,High Volatility,57,28.047,28
+ST-03,Airport Express,High Volatility,58,43.394,43
+ST-03,Airport Express,High Volatility,59,26.942,27
+ST-03,Airport Express,High Volatility,60,35.597,24
+ST-03,Airport Express,High Volatility,61,90.575,82
+ST-03,Airport Express,High Volatility,62,43.389,43
+ST-03,Airport Express,High Volatility,63,22.354,22
+ST-03,Airport Express,High Volatility,64,33.627,40
+ST-03,Airport Express,High Volatility,65,25.828,30
+ST-03,Airport Express,High Volatility,66,52.525,55
+ST-03,Airport Express,High Volatility,67,57.796,61
+ST-03,Airport Express,High Volatility,68,67.102,71
+ST-03,Airport Express,High Volatility,69,62.265,83
+ST-03,Airport Express,High Volatility,70,28.566,27
+ST-03,Airport Express,High Volatility,71,56.748,57
+ST-03,Airport Express,High Volatility,72,47.216,46
+ST-03,Airport Express,High Volatility,73,70.577,77
+ST-03,Airport Express,High Volatility,74,64.792,57
+ST-03,Airport Express,High Volatility,75,94.979,102
+ST-03,Airport Express,High Volatility,76,34.643,30
+ST-03,Airport Express,High Volatility,77,32.782,46
+ST-03,Airport Express,High Volatility,78,41.371,35
+ST-03,Airport Express,High Volatility,79,47.902,48
+ST-03,Airport Express,High Volatility,80,38.401,43
+ST-03,Airport Express,High Volatility,81,35.324,29
+ST-03,Airport Express,High Volatility,82,55.403,55
+ST-03,Airport Express,High Volatility,83,41.325,37
+ST-03,Airport Express,High Volatility,84,37.798,30
+ST-03,Airport Express,High Volatility,85,28.546,32
+ST-03,Airport Express,High Volatility,86,18.882,19
+ST-03,Airport Express,High Volatility,87,78.172,85
+ST-03,Airport Express,High Volatility,88,77.324,76
+ST-03,Airport Express,High Volatility,89,65.503,59
+ST-03,Airport Express,High Volatility,90,59.978,52
+ST-03,Airport Express,High Volatility,91,39.924,38
+ST-03,Airport Express,High Volatility,92,60.858,67
+ST-03,Airport Express,High Volatility,93,31.896,28
+ST-03,Airport Express,High Volatility,94,51.354,50
+ST-03,Airport Express,High Volatility,95,36.607,34
+ST-03,Airport Express,High Volatility,96,60.949,61
+ST-03,Airport Express,High Volatility,97,83.924,87
+ST-03,Airport Express,High Volatility,98,33.579,43
+ST-03,Airport Express,High Volatility,99,40.65,40
+ST-03,Airport Express,High Volatility,100,51.009,51
+ST-03,Airport Express,High Volatility,101,23.451,24
+ST-03,Airport Express,High Volatility,102,26.314,32
+ST-03,Airport Express,High Volatility,103,83.017,75
+ST-03,Airport Express,High Volatility,104,55.49,65
+ST-03,Airport Express,High Volatility,105,39.11,36
+ST-03,Airport Express,High Volatility,106,49.051,44
+ST-03,Airport Express,High Volatility,107,41.435,54
+ST-03,Airport Express,High Volatility,108,51.559,53
+ST-03,Airport Express,High Volatility,109,42.007,35
+ST-03,Airport Express,High Volatility,110,47.669,46
+ST-03,Airport Express,High Volatility,111,62.888,67
+ST-03,Airport Express,High Volatility,112,61.433,53
+ST-03,Airport Express,High Volatility,113,81.291,75
+ST-03,Airport Express,High Volatility,114,56.902,47
+ST-03,Airport Express,High Volatility,115,50.182,57
+ST-03,Airport Express,High Volatility,116,85.706,79
+ST-03,Airport Express,High Volatility,117,45.867,44
+ST-03,Airport Express,High Volatility,118,19.652,18
+ST-03,Airport Express,High Volatility,119,65.795,58
+ST-04,Central Mall,Suburban,0,56.39,50
+ST-04,Central Mall,Suburban,1,48.818,52
+ST-04,Central Mall,Suburban,2,43.739,56
+ST-04,Central Mall,Suburban,3,38.561,39
+ST-04,Central Mall,Suburban,4,30.859,27
+ST-04,Central Mall,Suburban,5,55.396,67
+ST-04,Central Mall,Suburban,6,40.838,36
+ST-04,Central Mall,Suburban,7,32.529,33
+ST-04,Central Mall,Suburban,8,38.322,38
+ST-04,Central Mall,Suburban,9,49.954,48
+ST-04,Central Mall,Suburban,10,47.695,44
+ST-04,Central Mall,Suburban,11,35.365,27
+ST-04,Central Mall,Suburban,12,57.607,67
+ST-04,Central Mall,Suburban,13,32.434,27
+ST-04,Central Mall,Suburban,14,60.305,61
+ST-04,Central Mall,Suburban,15,47.246,43
+ST-04,Central Mall,Suburban,16,41.514,44
+ST-04,Central Mall,Suburban,17,42.772,30
+ST-04,Central Mall,Suburban,18,46.051,48
+ST-04,Central Mall,Suburban,19,50.812,59
+ST-04,Central Mall,Suburban,20,29.661,31
+ST-04,Central Mall,Suburban,21,38.048,37
+ST-04,Central Mall,Suburban,22,45.727,56
+ST-04,Central Mall,Suburban,23,58.113,49
+ST-04,Central Mall,Suburban,24,57.599,61
+ST-04,Central Mall,Suburban,25,63.174,65
+ST-04,Central Mall,Suburban,26,56.962,57
+ST-04,Central Mall,Suburban,27,37.42,37
+ST-04,Central Mall,Suburban,28,45.087,39
+ST-04,Central Mall,Suburban,29,57.04,54
+ST-04,Central Mall,Suburban,30,55.754,59
+ST-04,Central Mall,Suburban,31,43.243,49
+ST-04,Central Mall,Suburban,32,50.498,55
+ST-04,Central Mall,Suburban,33,40.788,40
+ST-04,Central Mall,Suburban,34,31.872,27
+ST-04,Central Mall,Suburban,35,44.072,38
+ST-04,Central Mall,Suburban,36,43.488,42
+ST-04,Central Mall,Suburban,37,40.361,55
+ST-04,Central Mall,Suburban,38,50.858,52
+ST-04,Central Mall,Suburban,39,42.926,51
+ST-04,Central Mall,Suburban,40,49.27,52
+ST-04,Central Mall,Suburban,41,53.232,55
+ST-04,Central Mall,Suburban,42,73.695,80
+ST-04,Central Mall,Suburban,43,44.235,44
+ST-04,Central Mall,Suburban,44,58.301,64
+ST-04,Central Mall,Suburban,45,47.543,40
+ST-04,Central Mall,Suburban,46,48.148,47
+ST-04,Central Mall,Suburban,47,44.367,49
+ST-04,Central Mall,Suburban,48,46.628,55
+ST-04,Central Mall,Suburban,49,43.013,51
+ST-04,Central Mall,Suburban,50,55.924,58
+ST-04,Central Mall,Suburban,51,38.354,34
+ST-04,Central Mall,Suburban,52,31.804,23
+ST-04,Central Mall,Suburban,53,40.071,37
+ST-04,Central Mall,Suburban,54,39.137,39
+ST-04,Central Mall,Suburban,55,40.066,36
+ST-04,Central Mall,Suburban,56,43.853,52
+ST-04,Central Mall,Suburban,57,40.099,47
+ST-04,Central Mall,Suburban,58,43.717,59
+ST-04,Central Mall,Suburban,59,40.126,40
+ST-04,Central Mall,Suburban,60,49.502,41
+ST-04,Central Mall,Suburban,61,73.524,54
+ST-04,Central Mall,Suburban,62,47.333,39
+ST-04,Central Mall,Suburban,63,40.484,39
+ST-04,Central Mall,Suburban,64,25.699,22
+ST-04,Central Mall,Suburban,65,67.173,70
+ST-04,Central Mall,Suburban,66,47.916,51
+ST-04,Central Mall,Suburban,67,43.632,43
+ST-04,Central Mall,Suburban,68,26.042,31
+ST-04,Central Mall,Suburban,69,44.131,45
+ST-04,Central Mall,Suburban,70,46.541,43
+ST-04,Central Mall,Suburban,71,40.158,53
+ST-04,Central Mall,Suburban,72,33.109,35
+ST-04,Central Mall,Suburban,73,32.628,29
+ST-04,Central Mall,Suburban,74,67.435,66
+ST-04,Central Mall,Suburban,75,46.245,38
+ST-04,Central Mall,Suburban,76,40.15,39
+ST-04,Central Mall,Suburban,77,45.636,42
+ST-04,Central Mall,Suburban,78,44.949,36
+ST-04,Central Mall,Suburban,79,32.272,44
+ST-04,Central Mall,Suburban,80,55.074,55
+ST-04,Central Mall,Suburban,81,43.382,42
+ST-04,Central Mall,Suburban,82,46.385,41
+ST-04,Central Mall,Suburban,83,61.767,72
+ST-04,Central Mall,Suburban,84,33.326,29
+ST-04,Central Mall,Suburban,85,37.919,36
+ST-04,Central Mall,Suburban,86,48.482,44
+ST-04,Central Mall,Suburban,87,54.825,52
+ST-04,Central Mall,Suburban,88,39.325,43
+ST-04,Central Mall,Suburban,89,39.814,43
+ST-04,Central Mall,Suburban,90,51.868,49
+ST-04,Central Mall,Suburban,91,72.05,78
+ST-04,Central Mall,Suburban,92,45.968,43
+ST-04,Central Mall,Suburban,93,37.892,39
+ST-04,Central Mall,Suburban,94,35.454,44
+ST-04,Central Mall,Suburban,95,43.825,35
+ST-04,Central Mall,Suburban,96,54.248,60
+ST-04,Central Mall,Suburban,97,79.724,82
+ST-04,Central Mall,Suburban,98,42.207,39
+ST-04,Central Mall,Suburban,99,45.985,46
+ST-04,Central Mall,Suburban,100,64.635,56
+ST-04,Central Mall,Suburban,101,48.304,43
+ST-04,Central Mall,Suburban,102,47.406,37
+ST-04,Central Mall,Suburban,103,61.581,56
+ST-04,Central Mall,Suburban,104,46.223,42
+ST-04,Central Mall,Suburban,105,36.087,34
+ST-04,Central Mall,Suburban,106,58.557,55
+ST-04,Central Mall,Suburban,107,31.084,22
+ST-04,Central Mall,Suburban,108,56.236,49
+ST-04,Central Mall,Suburban,109,45.179,45
+ST-04,Central Mall,Suburban,110,42.305,39
+ST-04,Central Mall,Suburban,111,42.067,47
+ST-04,Central Mall,Suburban,112,43.788,54
+ST-04,Central Mall,Suburban,113,40.955,46
+ST-04,Central Mall,Suburban,114,49.846,46
+ST-04,Central Mall,Suburban,115,41.269,47
+ST-04,Central Mall,Suburban,116,28.584,31
+ST-04,Central Mall,Suburban,117,45.252,51
+ST-04,Central Mall,Suburban,118,55.603,58
+ST-04,Central Mall,Suburban,119,28.195,20
+ST-05,Northside Plaza,Suburban,0,40.309,42
+ST-05,Northside Plaza,Suburban,1,44.136,51
+ST-05,Northside Plaza,Suburban,2,41.018,42
+ST-05,Northside Plaza,Suburban,3,38.018,35
+ST-05,Northside Plaza,Suburban,4,39.072,37
+ST-05,Northside Plaza,Suburban,5,41.494,41
+ST-05,Northside Plaza,Suburban,6,32.349,28
+ST-05,Northside Plaza,Suburban,7,37.399,29
+ST-05,Northside Plaza,Suburban,8,54.687,61
+ST-05,Northside Plaza,Suburban,9,40.536,50
+ST-05,Northside Plaza,Suburban,10,38.26,27
+ST-05,Northside Plaza,Suburban,11,35.076,37
+ST-05,Northside Plaza,Suburban,12,32.413,39
+ST-05,Northside Plaza,Suburban,13,39.309,41
+ST-05,Northside Plaza,Suburban,14,39.802,41
+ST-05,Northside Plaza,Suburban,15,36.947,36
+ST-05,Northside Plaza,Suburban,16,59.149,52
+ST-05,Northside Plaza,Suburban,17,32.904,33
+ST-05,Northside Plaza,Suburban,18,31.534,19
+ST-05,Northside Plaza,Suburban,19,35.165,37
+ST-05,Northside Plaza,Suburban,20,37.159,40
+ST-05,Northside Plaza,Suburban,21,32.118,34
+ST-05,Northside Plaza,Suburban,22,39.136,41
+ST-05,Northside Plaza,Suburban,23,39.897,42
+ST-05,Northside Plaza,Suburban,24,42.389,38
+ST-05,Northside Plaza,Suburban,25,34.152,42
+ST-05,Northside Plaza,Suburban,26,47.154,36
+ST-05,Northside Plaza,Suburban,27,41.857,36
+ST-05,Northside Plaza,Suburban,28,60.154,69
+ST-05,Northside Plaza,Suburban,29,32.787,34
+ST-05,Northside Plaza,Suburban,30,32.094,31
+ST-05,Northside Plaza,Suburban,31,35.588,40
+ST-05,Northside Plaza,Suburban,32,39.915,37
+ST-05,Northside Plaza,Suburban,33,40.958,33
+ST-05,Northside Plaza,Suburban,34,41.843,39
+ST-05,Northside Plaza,Suburban,35,53.945,54
+ST-05,Northside Plaza,Suburban,36,26.289,19
+ST-05,Northside Plaza,Suburban,37,26.949,32
+ST-05,Northside Plaza,Suburban,38,36.767,42
+ST-05,Northside Plaza,Suburban,39,52.997,42
+ST-05,Northside Plaza,Suburban,40,42.749,59
+ST-05,Northside Plaza,Suburban,41,31.194,39
+ST-05,Northside Plaza,Suburban,42,38.779,40
+ST-05,Northside Plaza,Suburban,43,36.376,43
+ST-05,Northside Plaza,Suburban,44,36.145,32
+ST-05,Northside Plaza,Suburban,45,34.037,35
+ST-05,Northside Plaza,Suburban,46,38.211,37
+ST-05,Northside Plaza,Suburban,47,45.432,36
+ST-05,Northside Plaza,Suburban,48,34.571,30
+ST-05,Northside Plaza,Suburban,49,41.9,34
+ST-05,Northside Plaza,Suburban,50,43.227,44
+ST-05,Northside Plaza,Suburban,51,47.079,39
+ST-05,Northside Plaza,Suburban,52,31.998,30
+ST-05,Northside Plaza,Suburban,53,37.666,48
+ST-05,Northside Plaza,Suburban,54,33.343,40
+ST-05,Northside Plaza,Suburban,55,38.224,40
+ST-05,Northside Plaza,Suburban,56,38.178,42
+ST-05,Northside Plaza,Suburban,57,30.594,44
+ST-05,Northside Plaza,Suburban,58,38.626,44
+ST-05,Northside Plaza,Suburban,59,54.507,55
+ST-05,Northside Plaza,Suburban,60,40.987,38
+ST-05,Northside Plaza,Suburban,61,29.497,30
+ST-05,Northside Plaza,Suburban,62,31.651,49
+ST-05,Northside Plaza,Suburban,63,37.324,34
+ST-05,Northside Plaza,Suburban,64,31.778,32
+ST-05,Northside Plaza,Suburban,65,46.589,42
+ST-05,Northside Plaza,Suburban,66,28.883,28
+ST-05,Northside Plaza,Suburban,67,41.039,43
+ST-05,Northside Plaza,Suburban,68,27.821,32
+ST-05,Northside Plaza,Suburban,69,37.219,39
+ST-05,Northside Plaza,Suburban,70,30.97,17
+ST-05,Northside Plaza,Suburban,71,42.372,47
+ST-05,Northside Plaza,Suburban,72,45.07,46
+ST-05,Northside Plaza,Suburban,73,39.894,29
+ST-05,Northside Plaza,Suburban,74,45.461,42
+ST-05,Northside Plaza,Suburban,75,23.625,23
+ST-05,Northside Plaza,Suburban,76,38.538,41
+ST-05,Northside Plaza,Suburban,77,40.933,37
+ST-05,Northside Plaza,Suburban,78,41.883,31
+ST-05,Northside Plaza,Suburban,79,26.376,25
+ST-05,Northside Plaza,Suburban,80,40.494,40
+ST-05,Northside Plaza,Suburban,81,42.05,23
+ST-05,Northside Plaza,Suburban,82,38.459,40
+ST-05,Northside Plaza,Suburban,83,29.548,32
+ST-05,Northside Plaza,Suburban,84,33.993,42
+ST-05,Northside Plaza,Suburban,85,46.635,46
+ST-05,Northside Plaza,Suburban,86,45.619,41
+ST-05,Northside Plaza,Suburban,87,40.796,42
+ST-05,Northside Plaza,Suburban,88,42.537,44
+ST-05,Northside Plaza,Suburban,89,44.59,40
+ST-05,Northside Plaza,Suburban,90,40.711,30
+ST-05,Northside Plaza,Suburban,91,46.38,56
+ST-05,Northside Plaza,Suburban,92,46.085,46
+ST-05,Northside Plaza,Suburban,93,57.947,57
+ST-05,Northside Plaza,Suburban,94,34.242,40
+ST-05,Northside Plaza,Suburban,95,34.352,38
+ST-05,Northside Plaza,Suburban,96,21.754,23
+ST-05,Northside Plaza,Suburban,97,40.159,36
+ST-05,Northside Plaza,Suburban,98,52.353,57
+ST-05,Northside Plaza,Suburban,99,47.074,50
+ST-05,Northside Plaza,Suburban,100,43.497,50
+ST-05,Northside Plaza,Suburban,101,47.691,47
+ST-05,Northside Plaza,Suburban,102,41.067,39
+ST-05,Northside Plaza,Suburban,103,35.662,27
+ST-05,Northside Plaza,Suburban,104,54.931,63
+ST-05,Northside Plaza,Suburban,105,40.516,38
+ST-05,Northside Plaza,Suburban,106,45.893,46
+ST-05,Northside Plaza,Suburban,107,23.595,31
+ST-05,Northside Plaza,Suburban,108,24.422,25
+ST-05,Northside Plaza,Suburban,109,38.754,41
+ST-05,Northside Plaza,Suburban,110,31.78,30
+ST-05,Northside Plaza,Suburban,111,39.392,41
+ST-05,Northside Plaza,Suburban,112,34.344,34
+ST-05,Northside Plaza,Suburban,113,59.734,66
+ST-05,Northside Plaza,Suburban,114,45.191,37
+ST-05,Northside Plaza,Suburban,115,48.579,44
+ST-05,Northside Plaza,Suburban,116,25.272,21
+ST-05,Northside Plaza,Suburban,117,43.387,38
+ST-05,Northside Plaza,Suburban,118,36.403,50
+ST-05,Northside Plaza,Suburban,119,48.762,58
+ST-06,Harbor Promenade,Tourist Volatile,0,62.603,71
+ST-06,Harbor Promenade,Tourist Volatile,1,39.243,35
+ST-06,Harbor Promenade,Tourist Volatile,2,34.288,31
+ST-06,Harbor Promenade,Tourist Volatile,3,41.028,33
+ST-06,Harbor Promenade,Tourist Volatile,4,29.764,30
+ST-06,Harbor Promenade,Tourist Volatile,5,40.051,33
+ST-06,Harbor Promenade,Tourist Volatile,6,35.208,26
+ST-06,Harbor Promenade,Tourist Volatile,7,88.004,81
+ST-06,Harbor Promenade,Tourist Volatile,8,20.126,18
+ST-06,Harbor Promenade,Tourist Volatile,9,31.298,32
+ST-06,Harbor Promenade,Tourist Volatile,10,34.279,34
+ST-06,Harbor Promenade,Tourist Volatile,11,29.837,30
+ST-06,Harbor Promenade,Tourist Volatile,12,49.252,52
+ST-06,Harbor Promenade,Tourist Volatile,13,32.844,35
+ST-06,Harbor Promenade,Tourist Volatile,14,24.616,17
+ST-06,Harbor Promenade,Tourist Volatile,15,44.071,31
+ST-06,Harbor Promenade,Tourist Volatile,16,38.447,26
+ST-06,Harbor Promenade,Tourist Volatile,17,33.396,27
+ST-06,Harbor Promenade,Tourist Volatile,18,67.058,62
+ST-06,Harbor Promenade,Tourist Volatile,19,49.828,51
+ST-06,Harbor Promenade,Tourist Volatile,20,47.896,51
+ST-06,Harbor Promenade,Tourist Volatile,21,50.213,58
+ST-06,Harbor Promenade,Tourist Volatile,22,49.32,44
+ST-06,Harbor Promenade,Tourist Volatile,23,39.136,29
+ST-06,Harbor Promenade,Tourist Volatile,24,32.967,34
+ST-06,Harbor Promenade,Tourist Volatile,25,44.409,33
+ST-06,Harbor Promenade,Tourist Volatile,26,38.884,35
+ST-06,Harbor Promenade,Tourist Volatile,27,20.019,24
+ST-06,Harbor Promenade,Tourist Volatile,28,28.9,25
+ST-06,Harbor Promenade,Tourist Volatile,29,37.163,50
+ST-06,Harbor Promenade,Tourist Volatile,30,57.905,54
+ST-06,Harbor Promenade,Tourist Volatile,31,44.477,42
+ST-06,Harbor Promenade,Tourist Volatile,32,30.878,30
+ST-06,Harbor Promenade,Tourist Volatile,33,27.999,25
+ST-06,Harbor Promenade,Tourist Volatile,34,62.198,56
+ST-06,Harbor Promenade,Tourist Volatile,35,39.772,42
+ST-06,Harbor Promenade,Tourist Volatile,36,12.682,16
+ST-06,Harbor Promenade,Tourist Volatile,37,40.663,36
+ST-06,Harbor Promenade,Tourist Volatile,38,53.538,56
+ST-06,Harbor Promenade,Tourist Volatile,39,27.686,22
+ST-06,Harbor Promenade,Tourist Volatile,40,43.303,41
+ST-06,Harbor Promenade,Tourist Volatile,41,44.724,50
+ST-06,Harbor Promenade,Tourist Volatile,42,28.29,28
+ST-06,Harbor Promenade,Tourist Volatile,43,64.188,78
+ST-06,Harbor Promenade,Tourist Volatile,44,44.995,54
+ST-06,Harbor Promenade,Tourist Volatile,45,37.096,40
+ST-06,Harbor Promenade,Tourist Volatile,46,39.866,42
+ST-06,Harbor Promenade,Tourist Volatile,47,26.335,28
+ST-06,Harbor Promenade,Tourist Volatile,48,25.936,21
+ST-06,Harbor Promenade,Tourist Volatile,49,35.878,38
+ST-06,Harbor Promenade,Tourist Volatile,50,36.667,32
+ST-06,Harbor Promenade,Tourist Volatile,51,38.948,37
+ST-06,Harbor Promenade,Tourist Volatile,52,66.187,64
+ST-06,Harbor Promenade,Tourist Volatile,53,52.532,58
+ST-06,Harbor Promenade,Tourist Volatile,54,21.231,26
+ST-06,Harbor Promenade,Tourist Volatile,55,61.706,58
+ST-06,Harbor Promenade,Tourist Volatile,56,35.78,38
+ST-06,Harbor Promenade,Tourist Volatile,57,54.283,48
+ST-06,Harbor Promenade,Tourist Volatile,58,36.789,40
+ST-06,Harbor Promenade,Tourist Volatile,59,43.997,49
+ST-06,Harbor Promenade,Tourist Volatile,60,27.057,22
+ST-06,Harbor Promenade,Tourist Volatile,61,47.357,48
+ST-06,Harbor Promenade,Tourist Volatile,62,56.428,56
+ST-06,Harbor Promenade,Tourist Volatile,63,22.742,15
+ST-06,Harbor Promenade,Tourist Volatile,64,56.733,51
+ST-06,Harbor Promenade,Tourist Volatile,65,32.919,46
+ST-06,Harbor Promenade,Tourist Volatile,66,73.574,77
+ST-06,Harbor Promenade,Tourist Volatile,67,54.633,51
+ST-06,Harbor Promenade,Tourist Volatile,68,51.341,47
+ST-06,Harbor Promenade,Tourist Volatile,69,39.947,44
+ST-06,Harbor Promenade,Tourist Volatile,70,93.918,92
+ST-06,Harbor Promenade,Tourist Volatile,71,35.859,29
+ST-06,Harbor Promenade,Tourist Volatile,72,29.141,25
+ST-06,Harbor Promenade,Tourist Volatile,73,33.329,27
+ST-06,Harbor Promenade,Tourist Volatile,74,59.947,56
+ST-06,Harbor Promenade,Tourist Volatile,75,43.705,37
+ST-06,Harbor Promenade,Tourist Volatile,76,41.482,42
+ST-06,Harbor Promenade,Tourist Volatile,77,36.048,35
+ST-06,Harbor Promenade,Tourist Volatile,78,40.732,31
+ST-06,Harbor Promenade,Tourist Volatile,79,35.174,39
+ST-06,Harbor Promenade,Tourist Volatile,80,53.009,61
+ST-06,Harbor Promenade,Tourist Volatile,81,38.638,44
+ST-06,Harbor Promenade,Tourist Volatile,82,33.549,30
+ST-06,Harbor Promenade,Tourist Volatile,83,58.185,66
+ST-06,Harbor Promenade,Tourist Volatile,84,29.474,33
+ST-06,Harbor Promenade,Tourist Volatile,85,43.919,52
+ST-06,Harbor Promenade,Tourist Volatile,86,19.967,18
+ST-06,Harbor Promenade,Tourist Volatile,87,25.16,20
+ST-06,Harbor Promenade,Tourist Volatile,88,37.181,26
+ST-06,Harbor Promenade,Tourist Volatile,89,34.947,45
+ST-06,Harbor Promenade,Tourist Volatile,90,34.929,27
+ST-06,Harbor Promenade,Tourist Volatile,91,54.807,57
+ST-06,Harbor Promenade,Tourist Volatile,92,55.918,44
+ST-06,Harbor Promenade,Tourist Volatile,93,46.843,35
+ST-06,Harbor Promenade,Tourist Volatile,94,28.909,32
+ST-06,Harbor Promenade,Tourist Volatile,95,40.622,49
+ST-06,Harbor Promenade,Tourist Volatile,96,77.28,95
+ST-06,Harbor Promenade,Tourist Volatile,97,90.446,90
+ST-06,Harbor Promenade,Tourist Volatile,98,58.382,43
+ST-06,Harbor Promenade,Tourist Volatile,99,29.315,23
+ST-06,Harbor Promenade,Tourist Volatile,100,40.747,34
+ST-06,Harbor Promenade,Tourist Volatile,101,45.779,47
+ST-06,Harbor Promenade,Tourist Volatile,102,43.42,46
+ST-06,Harbor Promenade,Tourist Volatile,103,60.506,62
+ST-06,Harbor Promenade,Tourist Volatile,104,53.973,66
+ST-06,Harbor Promenade,Tourist Volatile,105,28.749,38
+ST-06,Harbor Promenade,Tourist Volatile,106,33.836,25
+ST-06,Harbor Promenade,Tourist Volatile,107,58.297,55
+ST-06,Harbor Promenade,Tourist Volatile,108,66.957,75
+ST-06,Harbor Promenade,Tourist Volatile,109,45.976,38
+ST-06,Harbor Promenade,Tourist Volatile,110,69.877,66
+ST-06,Harbor Promenade,Tourist Volatile,111,44.182,40
+ST-06,Harbor Promenade,Tourist Volatile,112,30.549,27
+ST-06,Harbor Promenade,Tourist Volatile,113,52.284,58
+ST-06,Harbor Promenade,Tourist Volatile,114,104.926,92
+ST-06,Harbor Promenade,Tourist Volatile,115,26.411,29
+ST-06,Harbor Promenade,Tourist Volatile,116,68.937,73
+ST-06,Harbor Promenade,Tourist Volatile,117,51.266,50
+ST-06,Harbor Promenade,Tourist Volatile,118,33.124,33
+ST-06,Harbor Promenade,Tourist Volatile,119,20.15,15
+ST-07,Westgate Retail,Neighborhood,0,31.353,42
+ST-07,Westgate Retail,Neighborhood,1,31.993,31
+ST-07,Westgate Retail,Neighborhood,2,30.354,37
+ST-07,Westgate Retail,Neighborhood,3,25.984,29
+ST-07,Westgate Retail,Neighborhood,4,23.604,26
+ST-07,Westgate Retail,Neighborhood,5,32.053,27
+ST-07,Westgate Retail,Neighborhood,6,28.935,30
+ST-07,Westgate Retail,Neighborhood,7,21.359,27
+ST-07,Westgate Retail,Neighborhood,8,29.579,33
+ST-07,Westgate Retail,Neighborhood,9,30.544,29
+ST-07,Westgate Retail,Neighborhood,10,22.372,21
+ST-07,Westgate Retail,Neighborhood,11,31.442,35
+ST-07,Westgate Retail,Neighborhood,12,22.884,23
+ST-07,Westgate Retail,Neighborhood,13,25.539,28
+ST-07,Westgate Retail,Neighborhood,14,22.908,31
+ST-07,Westgate Retail,Neighborhood,15,25.12,27
+ST-07,Westgate Retail,Neighborhood,16,23.636,24
+ST-07,Westgate Retail,Neighborhood,17,33.926,34
+ST-07,Westgate Retail,Neighborhood,18,27.809,20
+ST-07,Westgate Retail,Neighborhood,19,26.863,27
+ST-07,Westgate Retail,Neighborhood,20,34.47,26
+ST-07,Westgate Retail,Neighborhood,21,34.163,41
+ST-07,Westgate Retail,Neighborhood,22,27.197,15
+ST-07,Westgate Retail,Neighborhood,23,30.259,30
+ST-07,Westgate Retail,Neighborhood,24,26.293,29
+ST-07,Westgate Retail,Neighborhood,25,28.469,24
+ST-07,Westgate Retail,Neighborhood,26,24.271,18
+ST-07,Westgate Retail,Neighborhood,27,30.961,39
+ST-07,Westgate Retail,Neighborhood,28,34.704,43
+ST-07,Westgate Retail,Neighborhood,29,33.634,31
+ST-07,Westgate Retail,Neighborhood,30,29.149,36
+ST-07,Westgate Retail,Neighborhood,31,21.046,19
+ST-07,Westgate Retail,Neighborhood,32,26.103,23
+ST-07,Westgate Retail,Neighborhood,33,28.464,28
+ST-07,Westgate Retail,Neighborhood,34,23.163,25
+ST-07,Westgate Retail,Neighborhood,35,22.549,26
+ST-07,Westgate Retail,Neighborhood,36,36.308,46
+ST-07,Westgate Retail,Neighborhood,37,32.961,40
+ST-07,Westgate Retail,Neighborhood,38,31.349,38
+ST-07,Westgate Retail,Neighborhood,39,32.315,37
+ST-07,Westgate Retail,Neighborhood,40,23.753,21
+ST-07,Westgate Retail,Neighborhood,41,24.99,22
+ST-07,Westgate Retail,Neighborhood,42,29.962,36
+ST-07,Westgate Retail,Neighborhood,43,30.338,35
+ST-07,Westgate Retail,Neighborhood,44,22.956,21
+ST-07,Westgate Retail,Neighborhood,45,29.62,28
+ST-07,Westgate Retail,Neighborhood,46,28.546,33
+ST-07,Westgate Retail,Neighborhood,47,33.451,39
+ST-07,Westgate Retail,Neighborhood,48,30.362,36
+ST-07,Westgate Retail,Neighborhood,49,37.038,51
+ST-07,Westgate Retail,Neighborhood,50,27.222,24
+ST-07,Westgate Retail,Neighborhood,51,23.996,24
+ST-07,Westgate Retail,Neighborhood,52,36.861,49
+ST-07,Westgate Retail,Neighborhood,53,30.617,24
+ST-07,Westgate Retail,Neighborhood,54,28.573,23
+ST-07,Westgate Retail,Neighborhood,55,25.134,27
+ST-07,Westgate Retail,Neighborhood,56,27.271,29
+ST-07,Westgate Retail,Neighborhood,57,27.045,29
+ST-07,Westgate Retail,Neighborhood,58,23.833,22
+ST-07,Westgate Retail,Neighborhood,59,20.064,18
+ST-07,Westgate Retail,Neighborhood,60,26.945,29
+ST-07,Westgate Retail,Neighborhood,61,32.452,32
+ST-07,Westgate Retail,Neighborhood,62,35.211,38
+ST-07,Westgate Retail,Neighborhood,63,33.671,42
+ST-07,Westgate Retail,Neighborhood,64,34.002,36
+ST-07,Westgate Retail,Neighborhood,65,24.258,26
+ST-07,Westgate Retail,Neighborhood,66,30.053,31
+ST-07,Westgate Retail,Neighborhood,67,31.389,37
+ST-07,Westgate Retail,Neighborhood,68,31.715,37
+ST-07,Westgate Retail,Neighborhood,69,28.472,25
+ST-07,Westgate Retail,Neighborhood,70,29.458,35
+ST-07,Westgate Retail,Neighborhood,71,39.369,36
+ST-07,Westgate Retail,Neighborhood,72,33.502,29
+ST-07,Westgate Retail,Neighborhood,73,31.203,28
+ST-07,Westgate Retail,Neighborhood,74,32.129,29
+ST-07,Westgate Retail,Neighborhood,75,26.75,24
+ST-07,Westgate Retail,Neighborhood,76,31.85,25
+ST-07,Westgate Retail,Neighborhood,77,29.396,37
+ST-07,Westgate Retail,Neighborhood,78,32.928,28
+ST-07,Westgate Retail,Neighborhood,79,25.767,33
+ST-07,Westgate Retail,Neighborhood,80,32.478,28
+ST-07,Westgate Retail,Neighborhood,81,27.33,22
+ST-07,Westgate Retail,Neighborhood,82,32.503,30
+ST-07,Westgate Retail,Neighborhood,83,30.084,28
+ST-07,Westgate Retail,Neighborhood,84,29.05,26
+ST-07,Westgate Retail,Neighborhood,85,27.562,25
+ST-07,Westgate Retail,Neighborhood,86,28.593,25
+ST-07,Westgate Retail,Neighborhood,87,26.955,31
+ST-07,Westgate Retail,Neighborhood,88,27.472,26
+ST-07,Westgate Retail,Neighborhood,89,31.067,25
+ST-07,Westgate Retail,Neighborhood,90,21.868,20
+ST-07,Westgate Retail,Neighborhood,91,32.429,34
+ST-07,Westgate Retail,Neighborhood,92,32.52,23
+ST-07,Westgate Retail,Neighborhood,93,27.692,32
+ST-07,Westgate Retail,Neighborhood,94,29.581,26
+ST-07,Westgate Retail,Neighborhood,95,24.72,32
+ST-07,Westgate Retail,Neighborhood,96,30.739,32
+ST-07,Westgate Retail,Neighborhood,97,25.188,15
+ST-07,Westgate Retail,Neighborhood,98,17.982,16
+ST-07,Westgate Retail,Neighborhood,99,34.975,34
+ST-07,Westgate Retail,Neighborhood,100,24.294,34
+ST-07,Westgate Retail,Neighborhood,101,28.495,31
+ST-07,Westgate Retail,Neighborhood,102,29.76,36
+ST-07,Westgate Retail,Neighborhood,103,31.055,46
+ST-07,Westgate Retail,Neighborhood,104,28.891,32
+ST-07,Westgate Retail,Neighborhood,105,30.176,31
+ST-07,Westgate Retail,Neighborhood,106,27.59,23
+ST-07,Westgate Retail,Neighborhood,107,22.453,27
+ST-07,Westgate Retail,Neighborhood,108,28.714,24
+ST-07,Westgate Retail,Neighborhood,109,31.739,39
+ST-07,Westgate Retail,Neighborhood,110,24.521,21
+ST-07,Westgate Retail,Neighborhood,111,29.809,27
+ST-07,Westgate Retail,Neighborhood,112,38.333,28
+ST-07,Westgate Retail,Neighborhood,113,28.414,28
+ST-07,Westgate Retail,Neighborhood,114,28.644,28
+ST-07,Westgate Retail,Neighborhood,115,22.172,19
+ST-07,Westgate Retail,Neighborhood,116,24.072,33
+ST-07,Westgate Retail,Neighborhood,117,25.231,17
+ST-07,Westgate Retail,Neighborhood,118,31.535,32
+ST-07,Westgate Retail,Neighborhood,119,24.775,27
+ST-08,Eastbrook Corner,Neighborhood,0,22.248,23
+ST-08,Eastbrook Corner,Neighborhood,1,24.793,24
+ST-08,Eastbrook Corner,Neighborhood,2,25.386,29
+ST-08,Eastbrook Corner,Neighborhood,3,28.998,24
+ST-08,Eastbrook Corner,Neighborhood,4,23.514,31
+ST-08,Eastbrook Corner,Neighborhood,5,19.385,29
+ST-08,Eastbrook Corner,Neighborhood,6,21.098,23
+ST-08,Eastbrook Corner,Neighborhood,7,23.231,31
+ST-08,Eastbrook Corner,Neighborhood,8,19.686,18
+ST-08,Eastbrook Corner,Neighborhood,9,20.763,21
+ST-08,Eastbrook Corner,Neighborhood,10,21.127,20
+ST-08,Eastbrook Corner,Neighborhood,11,22.997,29
+ST-08,Eastbrook Corner,Neighborhood,12,26.026,31
+ST-08,Eastbrook Corner,Neighborhood,13,22.836,27
+ST-08,Eastbrook Corner,Neighborhood,14,26.298,35
+ST-08,Eastbrook Corner,Neighborhood,15,24.11,20
+ST-08,Eastbrook Corner,Neighborhood,16,20.865,17
+ST-08,Eastbrook Corner,Neighborhood,17,25.452,28
+ST-08,Eastbrook Corner,Neighborhood,18,24.842,24
+ST-08,Eastbrook Corner,Neighborhood,19,26.406,33
+ST-08,Eastbrook Corner,Neighborhood,20,27.24,39
+ST-08,Eastbrook Corner,Neighborhood,21,29.149,32
+ST-08,Eastbrook Corner,Neighborhood,22,26.161,27
+ST-08,Eastbrook Corner,Neighborhood,23,24.717,29
+ST-08,Eastbrook Corner,Neighborhood,24,26.425,21
+ST-08,Eastbrook Corner,Neighborhood,25,22.501,25
+ST-08,Eastbrook Corner,Neighborhood,26,22.255,17
+ST-08,Eastbrook Corner,Neighborhood,27,29.8,28
+ST-08,Eastbrook Corner,Neighborhood,28,22.16,23
+ST-08,Eastbrook Corner,Neighborhood,29,21.205,20
+ST-08,Eastbrook Corner,Neighborhood,30,26.159,22
+ST-08,Eastbrook Corner,Neighborhood,31,22.529,20
+ST-08,Eastbrook Corner,Neighborhood,32,27.196,36
+ST-08,Eastbrook Corner,Neighborhood,33,28.791,31
+ST-08,Eastbrook Corner,Neighborhood,34,21.625,17
+ST-08,Eastbrook Corner,Neighborhood,35,26.642,21
+ST-08,Eastbrook Corner,Neighborhood,36,22.083,19
+ST-08,Eastbrook Corner,Neighborhood,37,23.304,25
+ST-08,Eastbrook Corner,Neighborhood,38,25.273,33
+ST-08,Eastbrook Corner,Neighborhood,39,22.262,24
+ST-08,Eastbrook Corner,Neighborhood,40,24.923,22
+ST-08,Eastbrook Corner,Neighborhood,41,23.587,16
+ST-08,Eastbrook Corner,Neighborhood,42,27.293,28
+ST-08,Eastbrook Corner,Neighborhood,43,27.304,33
+ST-08,Eastbrook Corner,Neighborhood,44,22.278,22
+ST-08,Eastbrook Corner,Neighborhood,45,25.36,22
+ST-08,Eastbrook Corner,Neighborhood,46,27.949,35
+ST-08,Eastbrook Corner,Neighborhood,47,20.715,15
+ST-08,Eastbrook Corner,Neighborhood,48,23.566,23
+ST-08,Eastbrook Corner,Neighborhood,49,25.191,33
+ST-08,Eastbrook Corner,Neighborhood,50,20.588,22
+ST-08,Eastbrook Corner,Neighborhood,51,22.658,23
+ST-08,Eastbrook Corner,Neighborhood,52,30.796,38
+ST-08,Eastbrook Corner,Neighborhood,53,22.15,27
+ST-08,Eastbrook Corner,Neighborhood,54,22.501,23
+ST-08,Eastbrook Corner,Neighborhood,55,18.905,17
+ST-08,Eastbrook Corner,Neighborhood,56,26.114,22
+ST-08,Eastbrook Corner,Neighborhood,57,20.232,23
+ST-08,Eastbrook Corner,Neighborhood,58,23.641,22
+ST-08,Eastbrook Corner,Neighborhood,59,21.234,22
+ST-08,Eastbrook Corner,Neighborhood,60,24.916,24
+ST-08,Eastbrook Corner,Neighborhood,61,15.591,8
+ST-08,Eastbrook Corner,Neighborhood,62,24.395,20
+ST-08,Eastbrook Corner,Neighborhood,63,25.296,22
+ST-08,Eastbrook Corner,Neighborhood,64,22.743,21
+ST-08,Eastbrook Corner,Neighborhood,65,22.95,19
+ST-08,Eastbrook Corner,Neighborhood,66,22.332,21
+ST-08,Eastbrook Corner,Neighborhood,67,23.595,23
+ST-08,Eastbrook Corner,Neighborhood,68,29.866,26
+ST-08,Eastbrook Corner,Neighborhood,69,27.427,28
+ST-08,Eastbrook Corner,Neighborhood,70,23.592,31
+ST-08,Eastbrook Corner,Neighborhood,71,22.659,16
+ST-08,Eastbrook Corner,Neighborhood,72,27.017,27
+ST-08,Eastbrook Corner,Neighborhood,73,24.674,30
+ST-08,Eastbrook Corner,Neighborhood,74,20.516,15
+ST-08,Eastbrook Corner,Neighborhood,75,23.188,23
+ST-08,Eastbrook Corner,Neighborhood,76,29.33,33
+ST-08,Eastbrook Corner,Neighborhood,77,25.954,32
+ST-08,Eastbrook Corner,Neighborhood,78,22.695,23
+ST-08,Eastbrook Corner,Neighborhood,79,19.197,25
+ST-08,Eastbrook Corner,Neighborhood,80,24.898,17
+ST-08,Eastbrook Corner,Neighborhood,81,24.13,29
+ST-08,Eastbrook Corner,Neighborhood,82,23.485,25
+ST-08,Eastbrook Corner,Neighborhood,83,27.064,31
+ST-08,Eastbrook Corner,Neighborhood,84,26.004,16
+ST-08,Eastbrook Corner,Neighborhood,85,19.287,15
+ST-08,Eastbrook Corner,Neighborhood,86,24.15,22
+ST-08,Eastbrook Corner,Neighborhood,87,19.932,13
+ST-08,Eastbrook Corner,Neighborhood,88,22.386,17
+ST-08,Eastbrook Corner,Neighborhood,89,19.724,22
+ST-08,Eastbrook Corner,Neighborhood,90,19.822,14
+ST-08,Eastbrook Corner,Neighborhood,91,18.181,24
+ST-08,Eastbrook Corner,Neighborhood,92,25.348,20
+ST-08,Eastbrook Corner,Neighborhood,93,24.968,29
+ST-08,Eastbrook Corner,Neighborhood,94,23.883,18
+ST-08,Eastbrook Corner,Neighborhood,95,22.105,28
+ST-08,Eastbrook Corner,Neighborhood,96,19.522,22
+ST-08,Eastbrook Corner,Neighborhood,97,22.401,28
+ST-08,Eastbrook Corner,Neighborhood,98,24.985,25
+ST-08,Eastbrook Corner,Neighborhood,99,24.899,21
+ST-08,Eastbrook Corner,Neighborhood,100,29.229,34
+ST-08,Eastbrook Corner,Neighborhood,101,28.533,22
+ST-08,Eastbrook Corner,Neighborhood,102,24.022,24
+ST-08,Eastbrook Corner,Neighborhood,103,22.367,14
+ST-08,Eastbrook Corner,Neighborhood,104,21.31,21
+ST-08,Eastbrook Corner,Neighborhood,105,19.102,25
+ST-08,Eastbrook Corner,Neighborhood,106,20.229,25
+ST-08,Eastbrook Corner,Neighborhood,107,18.535,19
+ST-08,Eastbrook Corner,Neighborhood,108,30.838,30
+ST-08,Eastbrook Corner,Neighborhood,109,24.99,31
+ST-08,Eastbrook Corner,Neighborhood,110,26.276,14
+ST-08,Eastbrook Corner,Neighborhood,111,23.001,29
+ST-08,Eastbrook Corner,Neighborhood,112,33.715,37
+ST-08,Eastbrook Corner,Neighborhood,113,20.256,18
+ST-08,Eastbrook Corner,Neighborhood,114,18.845,14
+ST-08,Eastbrook Corner,Neighborhood,115,33.607,35
+ST-08,Eastbrook Corner,Neighborhood,116,19.391,11
+ST-08,Eastbrook Corner,Neighborhood,117,22.955,24
+ST-08,Eastbrook Corner,Neighborhood,118,21.56,20
+ST-08,Eastbrook Corner,Neighborhood,119,25.266,27

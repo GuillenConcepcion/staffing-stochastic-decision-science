@@ -1,0 +1,5 @@
+policy,cashiers,wage_mo,profit_mo,churn_cost_mo,lost_customers,cvar95_hr,sla_breach_pct,delta_mo,roi
+Status Quo (36 cajeros),36,237600.0,606848.0,281289.0,39305,726.64,26.3,0.0,Base
+Determinista Ingenuo (28 cajeros),28,184800.0,107553.0,406810.0,65158,-778.58,62.7,-499295.0,Destruye valor
+MILP Fijo (36 cajeros · $0 extra),36,237600.0,815864.0,108417.0,37114,1844.59,25.8,209016.0,Infinito ($0 extra)
+MILP Óptimo Regional (58 cajeros + SLA),58,382800.0,1338700.0,25703.0,1640,3349.8,0.1,731852.0,5.04x
